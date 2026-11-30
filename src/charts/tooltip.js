@@ -158,6 +158,9 @@ export default function module() {
          * @private
          */
         function buildSVG(container) {
+            if (svg && svg.node().parentNode !== container) {
+                container.appendChild(svg.node());
+            }
             if (!svg) {
                 svg = select(container)
                   .append('g')

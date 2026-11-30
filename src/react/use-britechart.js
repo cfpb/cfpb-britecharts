@@ -12,6 +12,7 @@ import { select } from 'd3';
  * @param {TData} options.data
  * @param {(chart: TChart, containerWidth: number) => void} options.configure
  * @param {Record<string, Function>=} options.onEvents
+ * @param {(chart: TChart, container: import('d3').Selection<HTMLDivElement, unknown, null, undefined>) => (void | (() => void))=} options.onRender Called after rendering and auto-resize; may return a cleanup function.
  * @param {unknown[]=} options.dependencies
  * @returns {import('react').RefObject<HTMLDivElement | null>}
  */
@@ -20,6 +21,7 @@ export function useBritechart({
     data,
     configure,
     onEvents,
+    onRender,
     dependencies = [],
 }) {
     const containerRef = useRef(null);
@@ -32,6 +34,14 @@ export function useBritechart({
         const chart = chartFactory();
         const container = select(containerRef.current);
         const containerWidth = containerRef.current.clientWidth || 700;
+        let renderCleanup;
+
+        const afterRender = () => {
+            if (typeof renderCleanup === 'function') {
+                renderCleanup();
+            }
+            renderCleanup = onRender && onRender(chart, container);
+        };
 
         configure(chart, containerWidth);
 
@@ -43,9 +53,19 @@ export function useBritechart({
             });
         }
 
+        chart.__afterResize = afterRender;
         container.datum(data).call(chart);
+        afterRender();
 
         return () => {
+            chart.__afterResize = null;
+            if (chart.__resizeObserver) {
+                chart.__resizeObserver.disconnect();
+                chart.__resizeObserver = null;
+            }
+            if (typeof renderCleanup === 'function') {
+                renderCleanup();
+            }
             container.selectAll('*').remove();
             container.datum([]);
         };

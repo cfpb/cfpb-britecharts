@@ -134,6 +134,9 @@ export default function module() {
          * @private
          */
         function buildSVG(container) {
+            if (svg && svg.node().parentNode !== container) {
+                container.appendChild(svg.node());
+            }
             if (!svg) {
                 svg = select(container)
                     .append('g')
@@ -156,6 +159,7 @@ export default function module() {
          * @return void
          */
         function drawTooltip(){
+            svg.selectAll('.tooltip-text').remove();
             tooltipTextContainer = svg.selectAll('.tooltip-group')
                 .append('g')
                 .classed('tooltip-text select-disable', true);

@@ -108,8 +108,8 @@ export function bindAutoResize(chart) {
     const target = container.parentElement || container;
     let lastWidth = Math.round(target.getBoundingClientRect().width);
 
-    chart.__resizeObserver = new ResizeObserver((entries) => {
-        if (chart.__resizing) {
+    const observer = new ResizeObserver((entries) => {
+        if (chart.__resizeObserver !== observer || chart.__resizing) {
             return;
         }
 
@@ -135,13 +135,17 @@ export function bindAutoResize(chart) {
 
             if (chart.__selection) {
                 chart(chart.__selection);
+                if (chart.__afterResize) {
+                    chart.__afterResize();
+                }
             }
         } finally {
             chart.__resizing = false;
         }
     });
 
-    chart.__resizeObserver.observe(target);
+    chart.__resizeObserver = observer;
+    observer.observe(target);
 }
 
 /**

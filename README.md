@@ -29,6 +29,33 @@ The typical use of Britecharts involves creating a chart using its simple API, t
 
     lineContainer.datum(dataset).call(lineChart);
 
+### React tooltip composition
+
+Use the optional `onRender` callback to mount a tooltip after the chart has
+created its host. It runs after the initial render and each `autoResize` redraw,
+and may return a cleanup function. Keep the tooltip instance stable and include
+changing configuration values in `dependencies`.
+
+```js
+const tooltip = useMemo(() => createTooltip(), []);
+const ref = useBritechart({
+    chartFactory: createLineChart,
+    data,
+    configure: chart => chart.width(700).autoResize(true),
+    onEvents: {
+        customMouseOver: tooltip.show,
+        customMouseMove: tooltip.update,
+        customMouseOut: tooltip.hide,
+    },
+    onRender: (chart, container) => {
+        container.select('.hover-marker').datum([]).call(tooltip);
+    },
+});
+```
+
+The host can be absent below the chart's tooltip threshold; the callback runs
+again if automatic resizing later creates it. Attach `ref` to the chart's `div`.
+
 ## API
 
 All the components expose some **common API methods** like width, height, and margin. Additionally, each chart or component can expose specific methods you can find in the documentation:
