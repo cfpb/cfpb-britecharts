@@ -50,7 +50,7 @@
 
 <article>
     <h1>Composing Your First Data Visualization</h1>
-<p>In the <a href="http://eventbrite.github.io/britecharts/getting-started.html">Getting Started Guide</a>, we saw how to set up a responsive Bar chart using Britecharts. This tutorial was easy to follow; however, most of the times our real-world requirements include other components to help communicate our data.</p>
+<p>In the <a href="https://cfpb.github.io/cfpb-britecharts/getting-started.html">Getting Started Guide</a>, we saw how to set up a responsive Bar chart using Britecharts. This tutorial was easy to follow; however, most of the times our real-world requirements include other components to help communicate our data.</p>
 <p>In this tutorial, we will create a complex data visualization. You will learn how to draw a line chart with a tooltip, how to add a legend and a data filtering tool using a brush chart.</p>
 <h2>Rendering a line chart</h2>
 <p>Let's build on top of the Bar Chart tutorial by using its code structure. This time, we download the full library bundle instead of just one chart:</p>
@@ -59,7 +59,7 @@
 <p>Then, we will instantiate a line chart:</p>
 <pre class="prettyprint source lang-js"><code>const lineChart = britecharts.line();
 </code></pre>
-<p>The shape of our data changed as well. We need to check the <a href="http://eventbrite.github.io/britecharts/global.html#LineChartData">line chart data schema</a> for this chart. In our case, it looks like this:</p>
+<p>The shape of our data changed as well. We need to check the <a href="https://cfpb.github.io/cfpb-britecharts/global.html#LineChartData">line chart data schema</a> for this chart. In our case, it looks like this:</p>
 <pre class="prettyprint source lang-js"><code>const lineData = {
     &quot;dataByTopic&quot;: [
         {
@@ -92,9 +92,9 @@
 container.datum(lineData).call(lineChart);
 </code></pre>
 <p>That renders the following chart:
-<img src="https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/simple-line-chart.png" alt="Simple Line Chart"></p>
+<img src="https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/simple-line-chart.png" alt="Simple Line Chart"></p>
 <h2>Adding a Tooltip</h2>
-<p>Now that we have a line chart working, we are going to add a tooltip to allow users to check the specific values on each date. We start by instantiating a new <a href="http://eventbrite.github.io/britecharts/module-Tooltip.html">Tooltip component</a>:</p>
+<p>Now that we have a line chart working, we are going to add a tooltip to allow users to check the specific values on each date. We start by instantiating a new <a href="https://cfpb.github.io/cfpb-britecharts/module-Tooltip.html">Tooltip component</a>:</p>
 <pre class="prettyprint source lang-js"><code>const chartTooltip = tooltip();
 </code></pre>
 <p>In the next step, we are going to bind the events triggering when users hover, move or exit the line chart to the tooltip. The methods from the tooltip we are going to use are <code>show</code>, <code>update</code> and <code>hide</code>. Let's see how:</p>
@@ -113,11 +113,11 @@ container.datum(lineData).call(lineChart);
 tooltipContainer.call(chartTooltip);
 </code></pre>
 <p>After the previous code, we will see a tooltip like the following:
-<img src="https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/line-chart-tooltip.png" alt="Line Chart with Tooltip"></p>
+<img src="https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/line-chart-tooltip.png" alt="Line Chart with Tooltip"></p>
 <h2>Drawing a Legend</h2>
 <p>Up to now, we have been working with a dataset that contains only one topic. But what happens if we have two topics? In this section, we will update our data to contain another set of entries. We add a legend component to show our users which line corresponds to which topic.</p>
 <p>First, we make a copy of the topic we already have and change some values. We named the new topic &quot;Radiant,&quot; and due to our default color schema, it shows as a dark green line.</p>
-<p>Now we instantiate our new <a href="http://eventbrite.github.io/britecharts/module-Legend.html">legend component</a>:</p>
+<p>Now we instantiate our new <a href="https://cfpb.github.io/cfpb-britecharts/module-Legend.html">legend component</a>:</p>
 <pre class="prettyprint source lang-js"><code>const chartLegend = britecharts.legend();
 </code></pre>
 <p>The same way as we needed a container for the chart, we require another for the legend. To do it, we first create a div:</p>
@@ -157,9 +157,9 @@ tooltipContainer.call(chartTooltip);
 
 legendContainer.datum(legendData).call(chartLegend);
 </code></pre>
-<p>Note how we have used the container width to position the legend in the center. You can see the rest of the options of the legend component in its <a href="http://eventbrite.github.io/britecharts/module-Legend.html">API reference page</a>.</p>
+<p>Note how we have used the container width to position the legend in the center. You can see the rest of the options of the legend component in its <a href="https://cfpb.github.io/cfpb-britecharts/module-Legend.html">API reference page</a>.</p>
 <p>The resulting chart is:
-<img src="https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/line-chart-legend.png" alt="Line Chart with Legend"></p>
+<img src="https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/line-chart-legend.png" alt="Line Chart with Legend"></p>
 <h2>Filtering Data with a Brush</h2>
 <p>Our current data is not that extensive, but in theory, our line chart could render datasets of any size. This could be a problem as we could get into a position where the data points get too close, and our users can't see the details of the data. One way of fixing this is by allowing to filter data, and the way we do it visually is by using a brush chart.</p>
 <p>In this section, we go over the process of adding a brush chart to our visualization, allowing to drag and drop a section of the data to zoom in that period.</p>
@@ -171,7 +171,7 @@ const brushContainer = d3.select('.brush-container');
 <p>We would need to add the container to the DOM:</p>
 <pre class="prettyprint source lang-html"><code>&lt;div class=&quot;brush-container&quot;>&lt;/div>
 </code></pre>
-<p>Now, as we did before, we are going to check the <a href="http://eventbrite.github.io/britecharts/module-Brush.html">Brush Chart API</a> and its <a href="http://eventbrite.github.io/britecharts/global.html#BrushChartData">data schema</a>. The data needs to look like this:</p>
+<p>Now, as we did before, we are going to check the <a href="https://cfpb.github.io/cfpb-britecharts/module-Brush.html">Brush Chart API</a> and its <a href="https://cfpb.github.io/cfpb-britecharts/global.html#BrushChartData">data schema</a>. The data needs to look like this:</p>
 <pre class="prettyprint source lang-json"><code>[
     {
         value: 1,
@@ -188,7 +188,7 @@ const brushContainer = d3.select('.brush-container');
     .reduce(getDateAndValueReducer, [])
     .reduce(consolidateDatesReducer, []);
 </code></pre>
-<p>In the first reducer function, we obtain the entries by date, keeping only date and values. On the second one, we remove duplicated dates and sum up the values to have an aggregate of them. You can check the details of these functions in the <a href="https://github.com/eventbrite/britecharts/blob/master/src/doc/html/tutorial-composing-dataviz.html">final code</a>.</p>
+<p>In the first reducer function, we obtain the entries by date, keeping only date and values. On the second one, we remove duplicated dates and sum up the values to have an aggregate of them. You can check the details of these functions in the <a href="https://github.com/cfpb/cfpb-britecharts/blob/main/src/doc/html/tutorial-composing-dataviz.html">final code</a>.</p>
 <p>Now we are ready to configure and render our brush using the usual pattern:</p>
 <pre class="prettyprint source lang-js"><code>chartBrush
     .width(containerWidth)
@@ -200,7 +200,7 @@ brushContainer.datum(brushData).call(chartBrush);
 </code></pre>
 <p>Notice that we are setting the x-axis format to a constant called <code>DAY_MONTH</code> within the axisTimeCombinations object. This <code>xAxisFormat</code> option is a way for us to select a date format that works for our data. In this case, it is the day of the month, as the default one (hours) was showing the same hour every day.</p>
 <p>This code renders a simple Brush chart:
-<img src="https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/simple-brush-chart.png" alt="Simple Brush Chart"></p>
+<img src="https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/simple-brush-chart.png" alt="Simple Brush Chart"></p>
 <p>This chart only serves as an overview of the sum of data in our dataset. What we want to do is, when we drag and drop a section of the brush, select that portion of our dataset and re-render the line chart with it.</p>
 <p>For that, we listen to the <code>customBrushEnd</code> event on the brush, that returns the period of the brush selection. We take the beginning and end of that period and filter our original data with them. Finally, we apply it to the line chart and re-render. Here is the code for it:</p>
 <pre class="prettyprint source lang-js"><code>chartBrush
@@ -217,7 +217,7 @@ brushContainer.datum(brushData).call(chartBrush);
     });
 </code></pre>
 <p>This results in a data visualization where we can focus on different sections of the data, and use our tooltip to see the values on those:
-<img src="https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/line-chart-with-brush-tooltip-legend.png" alt="Line with Brush, Tooltip and Legend"></p>
+<img src="https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/line-chart-with-brush-tooltip-legend.png" alt="Line with Brush, Tooltip and Legend"></p>
 <p>Here is the filtering logic for your reference:</p>
 <pre class="prettyprint source lang-js"><code>const isInRange = (startDate, endDate, {date}) => new Date(date) >= startDate && new Date(date) &lt;= endDate;
 const filterData = (brushStart, brushEnd) => {
@@ -234,10 +234,10 @@ const filterData = (brushStart, brushEnd) => {
     return data;
 };
 </code></pre>
-<p>You can see the full code of this tutorial <a href="https://github.com/eventbrite/britecharts/blob/master/src/doc/html/tutorial-composing-dataviz.html">in this file</a> and the <a href="http://eventbrite.github.io/britecharts/tutorial-composing-dataviz.html">tutorial working here</a>.</p>
+<p>You can see the full code of this tutorial <a href="https://github.com/cfpb/cfpb-britecharts/blob/main/src/doc/html/tutorial-composing-dataviz.html">in this file</a> and the <a href="https://cfpb.github.io/cfpb-britecharts/tutorial-composing-dataviz.html">tutorial working here</a>.</p>
 <h2>Summary</h2>
 <p>In this tutorial, we have seen how we can use different support components like the legend and tooltip to provide information about our charts. We also saw how we could use the brush chart to provide a high-level view of our dataset. We saw how to configure the brush to filter the data and how to reload our main chart with this new data.</p>
-<p>To learn more, you can read our <a href="http://eventbrite.github.io/britecharts/styling-dataviz.html">Styling Britecharts tutorial</a> or check our demos and documentation. If you decided to use Britecharts in your project, you could follow the <a href="http://eventbrite.github.io/britecharts/installing-britecharts.html">Installing Britecharts tutorial</a> to learn what's the better way to use Britecharts. Check also the <a href="http://eventbrite.github.io/britecharts/topics-index.html">Topics page</a> to learn more about our approach.</p>
+<p>To learn more, you can read our <a href="https://cfpb.github.io/cfpb-britecharts/styling-dataviz.html">Styling Britecharts tutorial</a> or check our demos and documentation. If you decided to use Britecharts in your project, you could follow the <a href="https://cfpb.github.io/cfpb-britecharts/installing-britecharts.html">Installing Britecharts tutorial</a> to learn what's the better way to use Britecharts. Check also the <a href="https://cfpb.github.io/cfpb-britecharts/topics-index.html">Topics page</a> to learn more about our approach.</p>
 <p>If you are excited about Britecharts, want to add more configurable properties or even create your own chart, please check our [Contributing Guide][contribute]. In it, we walk you through the development environment setup, running our docs and demos and creating new Pull Requests.</p>
 </article>
 
@@ -250,7 +250,7 @@ const filterData = (brushStart, brushEnd) => {
 <br class="clear">
 
 <footer>
-    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.5</a> on Mon Nov 30 2026 22:31:59 GMT+0000 (Coordinated Universal Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
+    Documentation generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 4.0.5</a> on Tue Dec 01 2026 01:55:14 GMT+0000 (Coordinated Universal Time) using the <a href="https://github.com/clenemt/docdash">docdash</a> theme.
 </footer>
 
 <script>prettyPrint();</script>
