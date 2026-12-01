@@ -41,6 +41,26 @@ import dataBuilder from '../fixtures/rowChartDataBuilder.js';
                 expect(actual).toEqual(expected);
             });
 
+            it('should preserve margins and breakpoint-dependent axis padding in row widths', () => {
+                const cases = [
+                    {width: 599, expected: 529},
+                    {width: 600, expected: 530},
+                    {width: 601, expected: 501},
+                    {width: 900, expected: 800},
+                ];
+
+                cases.forEach(({width, expected}) => {
+                    const container = containerFixture.append('div');
+                    const instance = chart().width(width)
+                        .margin({top: 20, right: 30, bottom: 30, left: 40})
+                        .yAxisPaddingBetweenChart(25);
+
+                    container.datum(dataset).call(instance);
+                    expect(Number(container.select('.row-wrapper .bg').attr('width'))).toEqual(expected);
+                    container.remove();
+                });
+            });
+
             describe('groups', () => {
                 it('should create a container-group', () => {
                     const expected = 1;

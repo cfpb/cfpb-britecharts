@@ -223,7 +223,7 @@ export default function module() {
             _selection.each(function(_data) {
                 const sideMargins = margin.left + margin.right;
 
-                chartWidth = width > 600 ? width - sideMargins - (yAxisPaddingBetweenChart * 1.2) - 100 :
+                chartWidth = width > 600 ? width - sideMargins - (yAxisPaddingBetweenChart * 1.2) :
                     width - sideMargins;
 
                 chartHeight = height - margin.top - margin.bottom;
