@@ -55,7 +55,7 @@ You can see the CDN links in action in:
 ## Building the source code
 To build the soure code, you need first to get the code. You can do it by cloning or downloading it from Github.com. You can clone the git repository by running:
 ```
-   git clone https://github.com/eventbrite/britecharts.git
+   git clone https://github.com/cfpb/cfpb-britecharts.git
 ```
 Or download the source code by navigating to the [Release Page][githubReleases] and click in the latest's release `zip` or `tar.gz` links.
 
@@ -69,13 +69,13 @@ To keep on learning more about Britecharts, you can follow our [Composing Your F
 If you are excited about Britecharts, want to add more configurable properties or even create your own chart, please check our [Contributing Guide][contributingGuide]. In it, we walk you through the development environment setup, running our docs and demos and creating new Pull Requests.
 
 [jsDelivrDist]: https://cdn.jsdelivr.net/npm/britecharts/dist/
-[cdnDemo]: https://eventbrite.github.io/britecharts/cdn.html
+[cdnDemo]: https://cfpb.github.io/cfpb-britecharts/cdn.html
 [jsbinSandbox]: https://jsbin.com/wativun/1/edit?html,js,output
 [codepenSandbox]: https://codepen.io/Golodhros/pen/PprGeP?editors=1010
-[contributingGuide]: https://github.com/eventbrite/britecharts/blob/master/.github/CONTRIBUTING.md
-[githubReleases]: https://github.com/eventbrite/britecharts/releases
-[home]: http://eventbrite.github.io/britecharts/
-[demos]: http://eventbrite.github.io/britecharts/tutorial-kitchen-sink.html
-[gettingStarted]: http://eventbrite.github.io/britecharts/getting-started.html
-[composingDataviz]: http://eventbrite.github.io/britecharts/composing-dataviz.html
-[stylingBritecharts]: http://eventbrite.github.io/britecharts/styling-dataviz.html
+[contributingGuide]: https://github.com/cfpb/cfpb-britecharts/blob/main/.github/CONTRIBUTING.md
+[githubReleases]: https://github.com/cfpb/cfpb-britecharts/releases
+[home]: https://cfpb.github.io/cfpb-britecharts/
+[demos]: https://cfpb.github.io/cfpb-britecharts/tutorial-kitchen-sink.html
+[gettingStarted]: https://cfpb.github.io/cfpb-britecharts/getting-started.html
+[composingDataviz]: https://cfpb.github.io/cfpb-britecharts/composing-dataviz.html
+[stylingBritecharts]: https://cfpb.github.io/cfpb-britecharts/styling-dataviz.html

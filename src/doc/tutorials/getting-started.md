@@ -138,13 +138,13 @@ To keep on learning more about Britecharts, you can follow our [Composing Your F
 
 If you are excited about Britecharts, want to add more configurable properties or even create your own chart, please check our [Contributing Guide][contribute]. In it, we walk you through the development environment setup, running our docs and demos and creating new Pull Requests.
 
-[home]: http://eventbrite.github.io/britecharts/
-[demos]: http://eventbrite.github.io/britecharts/tutorial-kitchen-sink.html
-[contribute]: https://github.com/eventbrite/britecharts/blob/master/.github/CONTRIBUTING.md
-[barChartAPI]: http://eventbrite.github.io/britecharts/module-Bar.html
-[barChartDataSchema]: http://eventbrite.github.io/britecharts/global.html#BarChartData
-[barChartImg]: https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/simple-bar-chart.png
-[simpleBarChartTutorialHTML]: https://github.com/eventbrite/britecharts/blob/master/src/doc/html/tutorial-simple-bar-chart.html
-[simpleBarChartTutorial]: http://eventbrite.github.io/britecharts/tutorial-simple-bar-chart.html
-[composingDataviz]: http://eventbrite.github.io/britecharts/composing-dataviz.html
-[installingBritecharts]: http://eventbrite.github.io/britecharts/installing-britecharts.html
+[home]: https://cfpb.github.io/cfpb-britecharts/
+[demos]: https://cfpb.github.io/cfpb-britecharts/tutorial-kitchen-sink.html
+[contribute]: https://github.com/cfpb/cfpb-britecharts/blob/main/.github/CONTRIBUTING.md
+[barChartAPI]: https://cfpb.github.io/cfpb-britecharts/module-Bar.html
+[barChartDataSchema]: https://cfpb.github.io/cfpb-britecharts/global.html#BarChartData
+[barChartImg]: https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/simple-bar-chart.png
+[simpleBarChartTutorialHTML]: https://github.com/cfpb/cfpb-britecharts/blob/main/src/doc/html/tutorial-simple-bar-chart.html
+[simpleBarChartTutorial]: https://cfpb.github.io/cfpb-britecharts/tutorial-simple-bar-chart.html
+[composingDataviz]: https://cfpb.github.io/cfpb-britecharts/composing-dataviz.html
+[installingBritecharts]: https://cfpb.github.io/cfpb-britecharts/installing-britecharts.html

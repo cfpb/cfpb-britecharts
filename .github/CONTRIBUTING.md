@@ -36,8 +36,8 @@
 
 ### Creating feature branches
 
-1- in local master, set upstream to https://github.com/eventbrite/britecharts.git
-`git remote add upstream https://github.com/eventbrite/britecharts.git`
+1- in local master, set upstream to https://github.com/cfpb/cfpb-britecharts.git
+`git remote add upstream https://github.com/cfpb/cfpb-britecharts.git`
 
 2- pull the most recent changes`git pull --rebase upstream master`
 
@@ -54,7 +54,7 @@ In order to generate the demos and see the documentation for the library you wou
 
  + Clone the repository with:
 
-    `git clone git@github.com:eventbrite/britecharts.git`
+    `git clone git@github.com:cfpb/cfpb-britecharts.git`
 
  + Change directory into the repository root and install its dependencies:
 
@@ -118,7 +118,7 @@ Adding a new chart is a bunch of work, but we hope that using the current code a
 
 
 ## Pull Requests
-Please use the [issue tracker](https://github.com/eventbrite/britecharts/issues) to discuss potential improvements you want to make before sending a Pull Request for larger changes.
+Please use the [issue tracker](https://github.com/cfpb/cfpb-britecharts/issues) to discuss potential improvements you want to make before sending a Pull Request for larger changes.
 
 We always have tickets labeled 'help wanted' or 'good first issue'. They are a great starting point if you want to contribute. Don't hesitate to ask questions about the issue if you are not sure about the strategy to follow.
 
@@ -128,7 +128,7 @@ You may also take on any issues that don't currently have an assignee and are la
 
 ## Reporting an Issue
 
-Please use the [issues](https://github.com/eventbrite/britecharts/issues) section of the Britecharts github profile to submit any bug, question, proposal or feature request.
+Please use the [issues](https://github.com/cfpb/cfpb-britecharts/issues) section of the Britecharts github profile to submit any bug, question, proposal or feature request.
 
 In the case of bugs, please be descriptive and, if possible, include a codepen with the issue happening or add a screenshot of the issue. You can use [this codepen bug template](https://codepen.io/Britecharts/pen/PRyZNy?editors=1010#0) as a jumping off point.
 
@@ -231,6 +231,6 @@ The build sequence consists of a small set of [Node][node] tasks. While you'll p
 **Note that for running `yarn run docs`, you will need to first have `yarn run demos:serve` in a different terminal.
 
 [node]: http://nodejs.org
-[styleguide]: https://github.com/eventbrite/britecharts/blob/master/CODESTYLEGUIDE.md
+[styleguide]: https://github.com/cfpb/cfpb-britecharts/blob/main/CODESTYLEGUIDE.md
 [yarn]: https://yarnpkg.com/lang/en/docs/install/
 [makeAPR]: http://makeapullrequest.com/

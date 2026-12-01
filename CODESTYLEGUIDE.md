@@ -196,7 +196,7 @@ Functions to help with text related operantions like wrapping text on a given wi
 ## Comments
 We enforce jsDoc comments in our review process, so all the functions will need a comment. We need also to be mindful and when we change the code of a function, check if its comments need an update.
 
-This is really important as our documentation gets generated from these jsDoc comments. You can read more about it [on the Contributing document](https://github.com/eventbrite/britecharts/blob/master/.github/CONTRIBUTING.md#jsdoc).
+This is really important as our documentation gets generated from these jsDoc comments. You can read more about it [on the Contributing document](https://github.com/cfpb/cfpb-britecharts/blob/main/.github/CONTRIBUTING.md#jsdoc).
 
 **[⬆ back to top](#table-of-contents)**
 
@@ -231,4 +231,4 @@ This special indentation of the `append` call is highlighting a modification on 
 
 
 
-NOTE: This is still work in progress, don't hesitate to ask for more by opening a new [github issue](https://github.com/eventbrite/britecharts/issues).
+NOTE: This is still work in progress, don't hesitate to ask for more by opening a new [github issue](https://github.com/cfpb/cfpb-britecharts/issues).

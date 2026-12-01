@@ -236,21 +236,21 @@ To learn more, you can read our [Styling Britecharts tutorial][stylingBritechart
 
 If you are excited about Britecharts, want to add more configurable properties or even create your own chart, please check our [Contributing Guide][contribute]. In it, we walk you through the development environment setup, running our docs and demos and creating new Pull Requests.
 
-[gettingStarted]: http://eventbrite.github.io/britecharts/getting-started.html
-[stylingBritecharts]: http://eventbrite.github.io/britecharts/styling-dataviz.html
-[installingBritecharts]: http://eventbrite.github.io/britecharts/installing-britecharts.html
-[lineChartImg]: https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/simple-line-chart.png
-[composingDatavizTutorialHTML]: https://github.com/eventbrite/britecharts/blob/master/src/doc/html/tutorial-composing-dataviz.html
-[composingDatavizTutorial]: http://eventbrite.github.io/britecharts/tutorial-composing-dataviz.html
-[lineChartAPIReference]: http://eventbrite.github.io/britecharts/module-Line.html
-[lineChartDataSchema]: http://eventbrite.github.io/britecharts/global.html#LineChartData
-[tooltipAPIReference]: http://eventbrite.github.io/britecharts/module-Tooltip.html
-[lineChartTooltipImg]: https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/line-chart-tooltip.png
-[legendAPIReference]: http://eventbrite.github.io/britecharts/module-Legend.html
-[lineChartLegendImg]: https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/line-chart-legend.png
-[brushChartAPIReference]: http://eventbrite.github.io/britecharts/module-Brush.html
-[brushChartDataSchema]: http://eventbrite.github.io/britecharts/global.html#BrushChartData
-[brushAxisCombinations]: http://eventbrite.github.io/britecharts/module-Brush.html#.axisTimeCombinations__anchor
-[brushChartImg]: https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/simple-brush-chart.png
-[lineBrushTooltipLegendImg]: https://raw.githubusercontent.com/eventbrite/britecharts/master/src/doc/images/tutorials/line-chart-with-brush-tooltip-legend.png
-[topicsIndex]: http://eventbrite.github.io/britecharts/topics-index.html
+[gettingStarted]: https://cfpb.github.io/cfpb-britecharts/getting-started.html
+[stylingBritecharts]: https://cfpb.github.io/cfpb-britecharts/styling-dataviz.html
+[installingBritecharts]: https://cfpb.github.io/cfpb-britecharts/installing-britecharts.html
+[lineChartImg]: https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/simple-line-chart.png
+[composingDatavizTutorialHTML]: https://github.com/cfpb/cfpb-britecharts/blob/main/src/doc/html/tutorial-composing-dataviz.html
+[composingDatavizTutorial]: https://cfpb.github.io/cfpb-britecharts/tutorial-composing-dataviz.html
+[lineChartAPIReference]: https://cfpb.github.io/cfpb-britecharts/module-Line.html
+[lineChartDataSchema]: https://cfpb.github.io/cfpb-britecharts/global.html#LineChartData
+[tooltipAPIReference]: https://cfpb.github.io/cfpb-britecharts/module-Tooltip.html
+[lineChartTooltipImg]: https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/line-chart-tooltip.png
+[legendAPIReference]: https://cfpb.github.io/cfpb-britecharts/module-Legend.html
+[lineChartLegendImg]: https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/line-chart-legend.png
+[brushChartAPIReference]: https://cfpb.github.io/cfpb-britecharts/module-Brush.html
+[brushChartDataSchema]: https://cfpb.github.io/cfpb-britecharts/global.html#BrushChartData
+[brushAxisCombinations]: https://cfpb.github.io/cfpb-britecharts/module-Brush.html#.axisTimeCombinations__anchor
+[brushChartImg]: https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/simple-brush-chart.png
+[lineBrushTooltipLegendImg]: https://raw.githubusercontent.com/cfpb/cfpb-britecharts/main/src/doc/images/tutorials/line-chart-with-brush-tooltip-legend.png
+[topicsIndex]: https://cfpb.github.io/cfpb-britecharts/topics-index.html

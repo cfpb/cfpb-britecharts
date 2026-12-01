@@ -5,7 +5,7 @@
 [![Build Status](https://travis-ci.org/eventbrite/britecharts.svg?branch=master)](https://travis-ci.org/eventbrite/britecharts)
 [![npm version](https://badge.fury.io/js/britecharts.svg)](https://badge.fury.io/js/britecharts)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/eventbrite/britecharts/blob/master/.github/CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/cfpb/cfpb-britecharts/blob/main/.github/CONTRIBUTING.md)
 [![Twitter Follow](https://img.shields.io/twitter/follow/britecharts.svg?style=social&label=Follow)](https://twitter.com/Britecharts/followers)
 
 | [![Line Chart][linechartimg]][linechartdemo] | [![Stacked Area Chart][stackedareachartlargeimg]][stackedareachartdemo] | [![Row Chart][rowchartimg]][rowchartdemo] |
@@ -124,10 +124,10 @@ Read more in the [license document][15]
 [2]: https://webpack.github.io/
 [3]: https://bost.ocks.org/mike/chart/
 [12]: https://nodejs.org/en/download/
-[13]: https://github.com/eventbrite/britecharts/releases
+[13]: https://github.com/cfpb/cfpb-britecharts/releases
 [14]: https://www.apache.org/licenses/LICENSE-2.0
 [15]: https://github.com/cfpb/cfpb-britecharts/blob/main/LICENSE.md
-[16]: https://github.com/eventbrite/britecharts/issues
+[16]: https://github.com/cfpb/cfpb-britecharts/issues
 [17]: https://github.com/babel/babel
 [19]: https://bleedingedgepress.com/our-books/developing-a-d3-js-edge/
 [20]: https://www.packtpub.com/web-development/mastering-d3js
@@ -138,9 +138,9 @@ Read more in the [license document][15]
 [30]: https://cfpb.github.io/cfpb-britecharts/module-Stacked-area.html
 [31]: https://cfpb.github.io/cfpb-britecharts/
 [32]: https://cfpb.github.io/cfpb-britecharts/demos/kitchen-sink.html
-[33]: https://github.com/eventbrite/britecharts
+[33]: https://github.com/cfpb/cfpb-britecharts
 [gettingstarted]: https://cfpb.github.io/cfpb-britecharts/getting-started.html
-[35]: https://github.com/eventbrite/britecharts/blob/master/.github/CONTRIBUTING.md
+[35]: https://github.com/cfpb/cfpb-britecharts/blob/main/.github/CONTRIBUTING.md
 [36]: https://cfpb.github.io/cfpb-britecharts/img/logo-stripes-small.png
 [37]: https://github.com/d3/d3-selection
 [cdndemo]: https://cfpb.github.io/cfpb-britecharts/demos/kitchen-sink.html
@@ -154,8 +154,8 @@ Read more in the [license document][15]
 [twitter]: https://twitter.com/britecharts
 [sunsdribble]: https://dribbble.com/sundai
 [d3slack]: https://d3js.slack.com/
-[proposals]: https://github.com/eventbrite/britecharts/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal
-[release3project]: https://github.com/eventbrite/britecharts/projects/2
+[proposals]: https://github.com/cfpb/cfpb-britecharts/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal
+[release3project]: https://github.com/cfpb/cfpb-britecharts/projects/2
 [linechartdemo]: https://cfpb.github.io/cfpb-britecharts/demos/line.html "Check the Demo"
 [rowchartdemo]: https://cfpb.github.io/cfpb-britecharts/demos/row.html "Check the Demo"
 [stackedareachartdemo]: https://cfpb.github.io/cfpb-britecharts/demos/stacked-area.html "Check the Demo"

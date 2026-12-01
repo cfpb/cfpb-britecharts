@@ -7,6 +7,6 @@ We have how to guides for different kinds of users:
 
 You can also check the [Topics page][topicsIndex] to learn more about Britecharts' approach and code philosophy.
 
-[userHowTo]: http://eventbrite.github.io/britecharts/user-how-to-guides.html
-[contributorHowTo]: http://eventbrite.github.io/britecharts/contributor-how-to-guides.html
-[topicsIndex]: http://eventbrite.github.io/britecharts/topics-index.html
+[userHowTo]: https://cfpb.github.io/cfpb-britecharts/user-how-to-guides.html
+[contributorHowTo]: https://cfpb.github.io/cfpb-britecharts/contributor-how-to-guides.html
+[topicsIndex]: https://cfpb.github.io/cfpb-britecharts/topics-index.html
