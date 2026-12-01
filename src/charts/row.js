@@ -983,12 +983,11 @@ export default function module() {
 
             if (labelsTotalCount) {
                 const ltc = labelsTotalCount.toLocaleString();
-                const compCountTxt = labelsTotalText + ' ' + ltc;
-                let cw = getTextWidth( compCountTxt, labelsSizeChild, 'Karla, sans-serif');
 
                 const complaintTotalGroup = svg.select( '.title-group' ).append( 'text' )
                     .text( null )
-                    .attr( 'x', chartWidth - cw - 15 )
+                    .attr( 'x', chartWidth - 10 )
+                    .attr( 'text-anchor', 'end' )
                     .attr( 'y', titleMarginTop );
 
                 complaintTotalGroup.append( 'tspan' )
@@ -1001,11 +1000,6 @@ export default function module() {
                     .attr( 'dx', 5 )
                     .attr( 'font-size', labelsSizeChild )
                     .attr( 'font-weight', 600 );
-
-                const titlexPos = width > 600 ? chartWidth - complaintTotalGroup.node().getBoundingClientRect().width - 10 :
-                    chartWidth - complaintTotalGroup.node().getBoundingClientRect().width - 10;
-
-                complaintTotalGroup.attr( 'x', titlexPos );
             }
 
             if (labelsInterval && width > 600) {

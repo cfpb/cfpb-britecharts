@@ -7,14 +7,13 @@ import dataBuilder from '../fixtures/rowChartDataBuilder.js';
 
     const aTestDataSet = () => new dataBuilder.RowDataBuilder();
     const buildDataSet = (dataSetName) => {
-        return aTestDataSet()
-            [dataSetName]()
+        return aTestDataSet()[dataSetName]()
             .build();
     };
 
 
     describe('Row Chart', () => {
-        let rowChart, dataset, containerFixture, f;
+        let rowChart, dataset, containerFixture;
 
         beforeEach(() => {
             dataset = buildDataSet('withFocusLens');
@@ -57,6 +56,22 @@ import dataBuilder from '../fixtures/rowChartDataBuilder.js';
 
                     container.datum(dataset).call(instance);
                     expect(Number(container.select('.row-wrapper .bg').attr('width'))).toEqual(expected);
+                    container.remove();
+                });
+            });
+
+            it('should right-align the total label to the chart edge at different widths', () => {
+                [599, 900].forEach((width) => {
+                    const container = containerFixture.append('div');
+                    const instance = chart().width(width).labelsTotalCount(6563560);
+
+                    container.datum(dataset).call(instance);
+                    const label = container.select('.title-group text');
+                    const rowWidth = Number(container.select('.row-wrapper .bg').attr('width'));
+
+                    expect(label.attr('text-anchor')).toBe('end');
+                    expect(Number(label.attr('x'))).toBe(rowWidth - 10);
+                    expect(label.text()).toContain('6,563,560');
                     container.remove();
                 });
             });
@@ -180,11 +195,11 @@ import dataBuilder from '../fixtures/rowChartDataBuilder.js';
 
             describe('when hovering a row', () => {
                 let callbackSpy, actualCallCount, actualArgumentsNumber,
-                    row
+                    row;
 
                 beforeEach(()=>{
                     callbackSpy = createSpy();
-                })
+                });
 
                 it('should trigger a callback on mouse over', () => {
                     row = containerFixture.select('.pct');
@@ -704,7 +719,7 @@ import dataBuilder from '../fixtures/rowChartDataBuilder.js';
     });
 
     describe('Row Chart', () => {
-        let rowChart, dataset, containerFixture, f;
+        let rowChart, dataset, containerFixture;
 
         beforeEach(() => {
             dataset = buildDataSet('withSeparatorsNoDelta');
@@ -736,11 +751,11 @@ import dataBuilder from '../fixtures/rowChartDataBuilder.js';
 
                 expect(actual).toEqual(expected);
             });
-        })
-    })
+        });
+    });
 
     describe('Print Mode Row Chart', () => {
-        let rowChart, dataset, containerFixture, f;
+        let rowChart, dataset, containerFixture;
 
         beforeEach(() => {
             dataset = buildDataSet('withFocusLens');
