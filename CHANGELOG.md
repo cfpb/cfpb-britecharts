@@ -1,5 +1,7 @@
 # Changelog
 
+## [2.7.5](https://github.com/cfpb/cfpb-britecharts/compare/v2.7.4...v2.7.5) (2026-12-01)
+
 ## [2.7.4](https://github.com/cfpb/cfpb-britecharts/compare/v2.7.3...v2.7.4) (2026-12-01)
 
 ## [2.7.3](https://github.com/cfpb/cfpb-britecharts/compare/v2.7.2...v2.7.3) (2026-11-30)
