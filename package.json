@@ -1,6 +1,6 @@
 {
     "name": "@cfpb/cfpb-britecharts",
-    "version": "2.7.5",
+    "version": "2.7.6",
     "packageManager": "yarn@4.19.0",
     "description": "Standards-based charting library for D3 v7",
     "main": "dist/cjs/index.js",
