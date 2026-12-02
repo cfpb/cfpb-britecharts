@@ -1,14 +1,16 @@
+@use "../helpers/variables";
+
 .vertical-grid-line,
 .horizontal-grid-line {
     fill: none;
     shape-rendering: crispedges;
-    stroke: $grey-200;
+    stroke: variables.$grey-200;
     stroke-width: 1;
     stroke-dasharray: 4, 4;
 }
 
 .horizontal-grid-line--highlighted {
-    stroke: $grey-700;
+    stroke: variables.$grey-700;
     stroke-dasharray: 2, 2;
 }
 
@@ -16,6 +18,6 @@
 .extended-x-line {
     fill: none;
     shape-rendering: crispedges;
-    stroke: $grey-300;
+    stroke: variables.$grey-300;
     stroke-width: 1;
 }

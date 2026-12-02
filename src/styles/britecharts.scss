@@ -1,16 +1,15 @@
 // Base Styles
-@import "base/_reset";
-@import "base/_typography";
+@use "base/reset";
+@use "base/typography";
 
 // Helpers
-@import "helpers/_variables";
-@import "helpers/loadingStates";
+@use "helpers/loadingStates";
 
 // Common Elements
-@import "common";
+@use "common";
 
 // Charts
-@import "charts/line";
-@import "charts/row";
-@import "charts/stacked-area";
-@import "charts/cfpb-barcharts";
+@use "charts/line";
+@use "charts/row";
+@use "charts/stacked-area";
+@use "charts/cfpb-barcharts";

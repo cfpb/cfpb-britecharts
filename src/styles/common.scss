@@ -1,8 +1,5 @@
-// Helpers
-@import "helpers/_variables";
-
 // Common Elements
-@import "common/_grid";
-@import "common/_axes";
-@import "common/_tooltip";
-@import "common/_legend";
+@use "common/grid";
+@use "common/axes";
+@use "common/tooltip";
+@use "common/legend";

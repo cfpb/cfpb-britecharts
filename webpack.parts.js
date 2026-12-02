@@ -13,16 +13,23 @@ exports.sassLoader = () => ({
     module: {
         rules: [
             {
-                test:/\.scss$/,
+                test: /\.scss$/,
+                sideEffects: true,
                 use: [
                     'style-loader',
                     'css-loader',
-                    'sass-loader',
+                    {
+                        loader: 'sass-loader',
+                        options: {
+                            api: 'modern-compiler',
+                            implementation: require.resolve('sass-embedded'),
+                        },
+                    },
                 ],
                 exclude: /node_modules/,
-            }
-        ]
-    }
+            },
+        ],
+    },
 });
 
 exports.noParseD3Vendor = () => ({
